@@ -2,9 +2,9 @@
 
 ## 🔄 Active work
 
-Meal plan app is live and in use. Week 1 is done, Week 2 started Friday 30 Oct 2026.
+Meal plan app is live and in use. The first 3-week cycle is done; the second started Friday 13 Nov 2026 with Week 1.
 
-1. Review Week 2 and Week 3 as David reaches them
+1. David is running the plan as it is for a while before tweaking calories or carbs; only make changes he asks for
 
 ## Context
 

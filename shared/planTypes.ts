@@ -52,6 +52,8 @@ export interface Recipe {
   batchCookedOn?: DayKey | null
   /** On the day the batch is cooked: the batch recipe to cook first. Its own ingredients marked "batch-cooked" are this portion's share. */
   cooksBatch?: string
+  /** Eaten from a batch cooked another day: its "batch-cooked" ingredients show as one portion of that batch. */
+  fromBatch?: string
   /** Left out on batch-cook recipes, which are eaten through other meals. */
   macros?: Macros
   tags: string[]

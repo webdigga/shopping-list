@@ -1,5 +1,5 @@
 import { ChevronLeft, Clock } from 'lucide-react'
-import type { RecipeIngredient } from '@shared/planTypes'
+import type { Recipe, RecipeIngredient } from '@shared/planTypes'
 import { getIngredient, getRecipe } from '@/plan/data'
 import { dayName, formatAmount, slotLabel } from '@/plan/format'
 import ui from '@/styles/ui.module.css'
@@ -13,11 +13,28 @@ function goBack() {
   else window.location.hash = '#/today'
 }
 
-function Ingredients({ id, title, items }: { id: string; title: string; items: RecipeIngredient[] }) {
+interface IngredientsProps {
+  id: string
+  title: string
+  items: RecipeIngredient[]
+  /** A batch cooked another day: listed first as one portion, in place of its ingredients. */
+  portionOf?: Recipe
+}
+
+function Ingredients({ id, title, items, portionOf }: IngredientsProps) {
   return (
     <section className={ui.section} aria-labelledby={id}>
       <h2 id={id} className={ui.sectionTitle}>{title}</h2>
       <ul className={ui.list}>
+        {portionOf && (
+          <li className={styles.ingredient} data-testid="batch-portion">
+            <span className={styles.amount}>1 portion</span>
+            <span className={styles.ingredientBody}>
+              <a href={`#/recipe/${portionOf.id}`}>{portionOf.name}</a>
+              <span className={ui.muted}>made ahead</span>
+            </span>
+          </li>
+        )}
         {items.map((item, i) => {
           const ingredient = getIngredient(item.ingredient)
           return (
@@ -67,7 +84,8 @@ export function RecipeScreen({ id }: { id: string }) {
   // On a batch-cook day the page leads with the whole batch, so the doubled amounts come first.
   const batch = recipe.cooksBatch ? getRecipe(recipe.cooksBatch) : undefined
   const portions = batch?.servingsCooked ?? recipe.servingsCooked
-  const extras = batch ? recipe.ingredients.filter(i => i.note !== BATCH_COOKED) : []
+  const portionOf = recipe.fromBatch ? getRecipe(recipe.fromBatch) : undefined
+  const ownIngredients = batch || portionOf ? recipe.ingredients.filter(i => i.note !== BATCH_COOKED) : recipe.ingredients
 
   return (
     <main className={ui.page}>
@@ -108,12 +126,12 @@ export function RecipeScreen({ id }: { id: string }) {
         <>
           <Ingredients id="batch-ingredients" title="Double batch ingredients" items={batch.ingredients} />
           <Method id="batch-method" title="Double batch method" steps={batch.method} />
-          {extras.length > 0 && <Ingredients id="ingredients" title="Also for this meal" items={extras} />}
+          {ownIngredients.length > 0 && <Ingredients id="ingredients" title="Also for this meal" items={ownIngredients} />}
           <Method id="method" title="To serve" steps={recipe.method} />
         </>
       ) : (
         <>
-          <Ingredients id="ingredients" title="Ingredients" items={recipe.ingredients} />
+          <Ingredients id="ingredients" title="Ingredients" items={ownIngredients} portionOf={portionOf} />
           <Method id="method" title="Method" steps={recipe.method} />
         </>
       )}

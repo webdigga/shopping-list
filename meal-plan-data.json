@@ -2359,7 +2359,7 @@
         },
         {
           "ingredient": "redonion",
-          "qty": 0.15,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -2376,15 +2376,15 @@
       "method": [
         "Boil 2 eggs for 9 minutes, cool and halve.",
         "Drain and rinse 1 tin butter beans; drain 1 tin tuna.",
-        "Chop a little red onion and add 50g mixed leaves.",
+        "Finely chop half a red onion and add 50g mixed leaves.",
         "Toss everything with 2 tsp olive oil, the juice of half a lemon, salt and pepper."
       ],
       "prepAhead": null,
       "tags": [],
       "macros": {
-        "kcal": 576,
-        "protein": 57,
-        "carbs": 32,
+        "kcal": 597,
+        "protein": 58,
+        "carbs": 36,
         "fat": 23
       }
     },
@@ -2493,13 +2493,13 @@
         },
         {
           "ingredient": "onion",
-          "qty": 0.33,
+          "qty": 0.5,
           "unit": "each",
           "note": "batch-cooked"
         },
         {
           "ingredient": "pepper",
-          "qty": 0.4,
+          "qty": 0.5,
           "unit": "each",
           "note": "batch-cooked"
         },
@@ -2549,12 +2549,13 @@
         "post-run"
       ],
       "macros": {
-        "kcal": 850,
+        "kcal": 864,
         "protein": 79,
-        "carbs": 102,
+        "carbs": 104,
         "fat": 15
       },
-      "batchCookedOn": "wed"
+      "batchCookedOn": "wed",
+      "fromBatch": "batch-turkey-chilli"
     },
     {
       "id": "turkey-chilli-brown",
@@ -2583,13 +2584,13 @@
         },
         {
           "ingredient": "onion",
-          "qty": 0.33,
+          "qty": 0.5,
           "unit": "each",
           "note": "batch-cooked"
         },
         {
           "ingredient": "pepper",
-          "qty": 0.4,
+          "qty": 0.5,
           "unit": "each",
           "note": "batch-cooked"
         },
@@ -2635,9 +2636,9 @@
       "prepAhead": null,
       "tags": [],
       "macros": {
-        "kcal": 669,
+        "kcal": 683,
         "protein": 75,
-        "carbs": 67,
+        "carbs": 70,
         "fat": 12
       },
       "batchCookedOn": "wed",
@@ -2672,7 +2673,7 @@
         },
         {
           "ingredient": "redonion",
-          "qty": 0.15,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -2689,14 +2690,14 @@
       "method": [
         "Steam 200g chicken breast for 20 to 25 minutes until cooked through; slice.",
         "Drain and rinse 1 tin butter beans. Tip 1 whole grain rice pouch into a bowl, cold, straight from the pouch.",
-        "Toss with the chicken, beans, 50g mixed leaves, a little chopped red onion, 1 tsp olive oil and lemon juice."
+        "Toss with the chicken, beans, 50g mixed leaves, half a red onion, finely chopped, 1 tsp olive oil and lemon juice."
       ],
       "prepAhead": null,
       "tags": [],
       "macros": {
-        "kcal": 826,
-        "protein": 71,
-        "carbs": 101,
+        "kcal": 848,
+        "protein": 72,
+        "carbs": 105,
         "fat": 14
       }
     },
@@ -2757,7 +2758,7 @@
         },
         {
           "ingredient": "pepper",
-          "qty": 0.6,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -2767,7 +2768,7 @@
         },
         {
           "ingredient": "onion",
-          "qty": 0.33,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -2812,9 +2813,9 @@
         "post-session"
       ],
       "macros": {
-        "kcal": 748,
-        "protein": 65,
-        "carbs": 87,
+        "kcal": 755,
+        "protein": 66,
+        "carbs": 89,
         "fat": 16
       }
     },
@@ -2842,7 +2843,7 @@
         },
         {
           "ingredient": "redonion",
-          "qty": 0.33,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -2864,9 +2865,9 @@
       "prepAhead": null,
       "tags": [],
       "macros": {
-        "kcal": 624,
+        "kcal": 634,
         "protein": 66,
-        "carbs": 56,
+        "carbs": 58,
         "fat": 13
       }
     },
@@ -2942,7 +2943,7 @@
         },
         {
           "ingredient": "onion",
-          "qty": 0.33,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -2977,9 +2978,9 @@
         "pre-run"
       ],
       "macros": {
-        "kcal": 796,
-        "protein": 72,
-        "carbs": 87,
+        "kcal": 806,
+        "protein": 73,
+        "carbs": 89,
         "fat": 15
       }
     },
@@ -3352,7 +3353,7 @@
         },
         {
           "ingredient": "garlic",
-          "qty": 0.25,
+          "qty": 0.5,
           "unit": "clove"
         }
       ],
@@ -3411,7 +3412,7 @@
         },
         {
           "ingredient": "garlic",
-          "qty": 0.25,
+          "qty": 0.5,
           "unit": "clove"
         }
       ],
@@ -3487,7 +3488,8 @@
         "carbs": 91,
         "fat": 13
       },
-      "batchCookedOn": "wed"
+      "batchCookedOn": "wed",
+      "fromBatch": "batch-burrito-beef"
     },
     {
       "id": "burrito-brown",
@@ -3617,7 +3619,7 @@
         },
         {
           "ingredient": "pepper",
-          "qty": 0.7,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -3662,9 +3664,9 @@
         "post-session"
       ],
       "macros": {
-        "kcal": 1051,
+        "kcal": 1044,
         "protein": 80,
-        "carbs": 106,
+        "carbs": 104,
         "fat": 33
       }
     },
@@ -3724,7 +3726,7 @@
         },
         {
           "ingredient": "onion",
-          "qty": 0.25,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -3757,9 +3759,9 @@
       "prepAhead": null,
       "tags": [],
       "macros": {
-        "kcal": 631,
-        "protein": 58,
-        "carbs": 67,
+        "kcal": 646,
+        "protein": 59,
+        "carbs": 70,
         "fat": 12
       }
     },
@@ -3842,7 +3844,7 @@
         },
         {
           "ingredient": "pepper",
-          "qty": 0.7,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -3859,9 +3861,9 @@
       "prepAhead": null,
       "tags": [],
       "macros": {
-        "kcal": 589,
+        "kcal": 581,
         "protein": 58,
-        "carbs": 44,
+        "carbs": 43,
         "fat": 19
       }
     },
@@ -4037,7 +4039,8 @@
         "carbs": 74,
         "fat": 19
       },
-      "batchCookedOn": "tue"
+      "batchCookedOn": "tue",
+      "fromBatch": "batch-pancakes"
     },
     {
       "id": "shakshuka",
@@ -4058,38 +4061,45 @@
         },
         {
           "ingredient": "tomatoestin",
-          "qty": 0.67,
-          "unit": "tin"
+          "qty": 0.6667,
+          "unit": "tin",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "pepper",
-          "qty": 0.7,
-          "unit": "each"
+          "qty": 0.6667,
+          "unit": "each",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "onion",
-          "qty": 0.33,
-          "unit": "each"
+          "qty": 0.3333,
+          "unit": "each",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "garlic",
           "qty": 1,
-          "unit": "clove"
+          "unit": "clove",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "cumin",
           "qty": 0.5,
-          "unit": "tsp"
+          "unit": "tsp",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "paprika",
           "qty": 0.5,
-          "unit": "tsp"
+          "unit": "tsp",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "oil",
           "qty": 5,
-          "unit": "g"
+          "unit": "g",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "sourdough",
@@ -4103,7 +4113,7 @@
         }
       ],
       "method": [
-        "Uses the shakshuka sauce batch (2 tins tomatoes, 2 peppers, 1 onion, garlic, cumin, paprika, 1 tbsp oil, simmered 20 minutes; makes 3 portions).",
+        "Uses one tub of the shakshuka sauce made on Friday evening.",
         "Heat one portion in a small pan. Stir in 165g egg whites, then make 4 wells and crack in 4 eggs.",
         "Cover and cook on low for 6–8 minutes until set.",
         "Toast 1 slice of sourdough in a dry frying pan, about 3 minutes each side (from frozen is fine). Serve with a glass of kefir (165ml)."
@@ -4111,11 +4121,12 @@
       "prepAhead": null,
       "tags": [],
       "macros": {
-        "kcal": 719,
+        "kcal": 718,
         "protein": 59,
         "carbs": 47,
         "fat": 31
-      }
+      },
+      "fromBatch": "batch-shakshuka-sauce"
     },
     {
       "id": "shakshuka-postrun",
@@ -4136,38 +4147,45 @@
         },
         {
           "ingredient": "tomatoestin",
-          "qty": 0.67,
-          "unit": "tin"
+          "qty": 0.6667,
+          "unit": "tin",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "pepper",
-          "qty": 0.7,
-          "unit": "each"
+          "qty": 0.6667,
+          "unit": "each",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "onion",
-          "qty": 0.33,
-          "unit": "each"
+          "qty": 0.3333,
+          "unit": "each",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "garlic",
           "qty": 1,
-          "unit": "clove"
+          "unit": "clove",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "cumin",
           "qty": 0.5,
-          "unit": "tsp"
+          "unit": "tsp",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "paprika",
           "qty": 0.5,
-          "unit": "tsp"
+          "unit": "tsp",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "oil",
           "qty": 5,
-          "unit": "g"
+          "unit": "g",
+          "note": "batch-cooked"
         },
         {
           "ingredient": "sourdough",
@@ -4197,11 +4215,12 @@
         "post-run"
       ],
       "macros": {
-        "kcal": 876,
+        "kcal": 875,
         "protein": 64,
         "carbs": 77,
         "fat": 32
-      }
+      },
+      "fromBatch": "batch-shakshuka-sauce"
     },
     {
       "id": "protein-bowl",
@@ -4436,7 +4455,8 @@
         "carbs": 73,
         "fat": 17
       },
-      "batchCookedOn": "wed"
+      "batchCookedOn": "wed",
+      "fromBatch": "batch-beef-larb"
     },
     {
       "id": "larb-brown",
@@ -4744,7 +4764,7 @@
         },
         {
           "ingredient": "onion",
-          "qty": 0.33,
+          "qty": 0.5,
           "unit": "each"
         },
         {
@@ -4779,9 +4799,9 @@
         "pre-run"
       ],
       "macros": {
-        "kcal": 662,
-        "protein": 54,
-        "carbs": 81,
+        "kcal": 672,
+        "protein": 55,
+        "carbs": 83,
         "fat": 10
       }
     },
@@ -4889,7 +4909,7 @@
         },
         {
           "ingredient": "pepper",
-          "qty": 0.75,
+          "qty": 1,
           "unit": "each"
         },
         {
@@ -4966,7 +4986,7 @@
         },
         {
           "ingredient": "garlic",
-          "qty": 0.5,
+          "qty": 1,
           "unit": "clove",
           "note": "crushed"
         }
@@ -5341,9 +5361,9 @@
             "Freeze the other half for Week 3"
           ],
           "totals": {
-            "kcal": 2103,
-            "protein": 188,
-            "carbs": 190,
+            "kcal": 2123,
+            "protein": 189,
+            "carbs": 194,
             "fat": 58
           },
           "note": null
@@ -5441,9 +5461,9 @@
             "Evening: soak 40g oats in a splash of water in the fridge, with 100g frozen berries on top, for tomorrow's skyr bowl"
           ],
           "totals": {
-            "kcal": 2205,
-            "protein": 202,
-            "carbs": 180,
+            "kcal": 2227,
+            "protein": 203,
+            "carbs": 184,
             "fat": 71
           },
           "note": null
@@ -5496,9 +5516,9 @@
             "Evening: mix 60g steel-cut oats with 284ml milk (half a pint) in a jar and fridge it, for tomorrow's overnight oats with banana"
           ],
           "totals": {
-            "kcal": 1981,
-            "protein": 162,
-            "carbs": 137,
+            "kcal": 2002,
+            "protein": 163,
+            "carbs": 141,
             "fat": 81
           },
           "note": "Long run: go first thing, before breakfast. Intervals: eat breakfast first, then go about 2 hours later."
@@ -5545,9 +5565,9 @@
           ],
           "prep": [],
           "totals": {
-            "kcal": 2313,
-            "protein": 163,
-            "carbs": 273,
+            "kcal": 2320,
+            "protein": 164,
+            "carbs": 275,
             "fat": 61
           },
           "note": null
@@ -5588,15 +5608,15 @@
           ],
           "prep": [
             {
-              "text": "Evening: batch-cook the turkey chilli: brown 500g turkey mince, add 1 chopped onion, ¾ pepper, 2 garlic cloves, 2 tsp cumin, 2 tsp smoked paprika, 1 tsp chilli flakes, 1 tin kidney beans and 1 tin chopped tomatoes; simmer 25 minutes. Eat one portion, fridge one for Thursday",
+              "text": "Evening: batch-cook the turkey chilli: brown 500g turkey mince, add 1 chopped onion, 1 pepper, 2 garlic cloves, 2 tsp cumin, 2 tsp smoked paprika, 1 tsp chilli flakes, 1 tin kidney beans and 1 tin chopped tomatoes; simmer 25 minutes. Eat one portion, fridge one for Thursday",
               "recipe": "batch-turkey-chilli"
             },
             "Evening: mix 60g steel-cut oats with 284ml milk (half a pint) in a jar and fridge it, for tomorrow's overnight oats with banana"
           ],
           "totals": {
-            "kcal": 1913,
+            "kcal": 1927,
             "protein": 177,
-            "carbs": 140,
+            "carbs": 143,
             "fat": 70
           },
           "note": null
@@ -5639,9 +5659,9 @@
             "Evening: take the 2 frozen pork loin steaks out and put them in the fridge for tomorrow, if you froze them last time"
           ],
           "totals": {
-            "kcal": 2249,
+            "kcal": 2263,
             "protein": 181,
-            "carbs": 236,
+            "carbs": 238,
             "fat": 63
           },
           "note": null
@@ -5754,7 +5774,7 @@
           "ingredient": "onion",
           "name": "Brown onions",
           "category": "core",
-          "totalQty": 1.32,
+          "totalQty": 2,
           "unit": "each",
           "packSize": 1,
           "packUnit": "bag",
@@ -5772,7 +5792,7 @@
           "ingredient": "redonion",
           "name": "Red onions",
           "category": "core",
-          "totalQty": 0.63,
+          "totalQty": 1.5,
           "unit": "each",
           "packSize": 3,
           "packUnit": "each",
@@ -5940,7 +5960,7 @@
           "ingredient": "pepper",
           "name": "Peppers",
           "category": "fresh",
-          "totalQty": 2.4,
+          "totalQty": 2.5,
           "unit": "each",
           "packSize": 1,
           "packUnit": "each",
@@ -6575,9 +6595,9 @@
           ],
           "prep": [],
           "totals": {
-            "kcal": 2398,
+            "kcal": 2390,
             "protein": 170,
-            "carbs": 198,
+            "carbs": 197,
             "fat": 96
           },
           "note": null
@@ -6679,9 +6699,9 @@
           ],
           "prep": [],
           "totals": {
-            "kcal": 2633,
+            "kcal": 2626,
             "protein": 181,
-            "carbs": 285,
+            "carbs": 283,
             "fat": 81
           },
           "note": null
@@ -6773,9 +6793,9 @@
             "Evening: soak 30g oats in a splash of water in the fridge, with 100g frozen raspberries on top, for tomorrow's quark bowl"
           ],
           "totals": {
-            "kcal": 2219,
-            "protein": 155,
-            "carbs": 233,
+            "kcal": 2234,
+            "protein": 156,
+            "carbs": 236,
             "fat": 67
           },
           "note": null
@@ -6854,7 +6874,7 @@
           "ingredient": "garlic",
           "name": "Garlic",
           "category": "core",
-          "totalQty": 6.5,
+          "totalQty": 7,
           "unit": "clove",
           "packSize": 1,
           "packUnit": "bulb",
@@ -6872,7 +6892,7 @@
           "ingredient": "onion",
           "name": "Brown onions",
           "category": "core",
-          "totalQty": 1.25,
+          "totalQty": 1.5,
           "unit": "each",
           "packSize": 1,
           "packUnit": "bag",
@@ -7128,7 +7148,7 @@
           "ingredient": "pepper",
           "name": "Peppers",
           "category": "fresh",
-          "totalQty": 1.4,
+          "totalQty": 1,
           "unit": "each",
           "packSize": 1,
           "packUnit": "each",
@@ -7137,7 +7157,7 @@
             "sun",
             "tue"
           ],
-          "buy": "2 loose",
+          "buy": "1 loose",
           "lastNeededOn": "tue"
         },
         {
@@ -7654,9 +7674,9 @@
             }
           ],
           "totals": {
-            "kcal": 1866,
-            "protein": 175,
-            "carbs": 175,
+            "kcal": 1876,
+            "protein": 176,
+            "carbs": 177,
             "fat": 45
           },
           "note": null
@@ -7709,7 +7729,7 @@
           ],
           "prep": [],
           "totals": {
-            "kcal": 1284,
+            "kcal": 1283,
             "protein": 77,
             "carbs": 128,
             "fat": 48
@@ -7754,7 +7774,7 @@
             "Evening: soak 30g oats in a splash of water in the fridge, with 100g frozen raspberries on top, for tomorrow's quark bowl"
           ],
           "totals": {
-            "kcal": 2344,
+            "kcal": 2343,
             "protein": 178,
             "carbs": 183,
             "fat": 91
@@ -7910,7 +7930,7 @@
             }
           ],
           "totals": {
-            "kcal": 2079,
+            "kcal": 2078,
             "protein": 172,
             "carbs": 167,
             "fat": 77
@@ -8055,7 +8075,7 @@
           "ingredient": "onion",
           "name": "Brown onions",
           "category": "core",
-          "totalQty": 1.32,
+          "totalQty": 1.5,
           "unit": "each",
           "packSize": 1,
           "packUnit": "bag",
@@ -8302,7 +8322,7 @@
           "ingredient": "pepper",
           "name": "Peppers",
           "category": "fresh",
-          "totalQty": 2.1,
+          "totalQty": 2,
           "unit": "each",
           "packSize": 1,
           "packUnit": "each",
@@ -8312,7 +8332,7 @@
             "sun",
             "wed"
           ],
-          "buy": "3 loose",
+          "buy": "2 loose",
           "lastNeededOn": "wed"
         },
         {
@@ -8553,7 +8573,7 @@
           "ingredient": "tomatoestin",
           "name": "Chopped tomatoes, tinned (400g tin)",
           "category": "pantry",
-          "totalQty": 3.01,
+          "totalQty": 3,
           "unit": "tin",
           "packSize": 1,
           "packUnit": "tin",

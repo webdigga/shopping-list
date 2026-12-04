@@ -117,7 +117,23 @@ describe('recipe methods', () => {
   })
 })
 
+describe('counted amounts', () => {
+  // A portion's share of a batch can be a third: the page shows it as one portion of the batch.
+  it('are halves or wholes, never thirds or quarters', () => {
+    for (const r of plan.recipes) for (const i of r.ingredients) {
+      if (i.unit !== 'g' && i.unit !== 'ml' && i.note !== 'batch-cooked') expect(Number.isInteger(i.qty * 2), `${r.id} ${i.ingredient} ${i.qty}`).toBe(true)
+    }
+  })
+})
+
 describe('batch-cook days', () => {
+  it('give every portion of a batch its share, so nothing on the page hides an amount', () => {
+    for (const r of plan.recipes) {
+      if (!r.fromBatch) continue
+      expect(r.ingredients.some(i => i.note === 'batch-cooked'), r.id).toBe(true)
+    }
+  })
+
   it('lead with the batch recipe when the meal eaten that day cooks it', () => {
     for (const w of plan.weeks) for (const d of w.days) {
       const linked = d.prep.flatMap(p => (typeof p === 'string' ? [] : [p.recipe]))
@@ -132,8 +148,9 @@ describe('batch-cook days', () => {
 
   it('mark only ingredients the batch recipe uses as batch-cooked', () => {
     for (const r of plan.recipes) {
-      if (!r.cooksBatch) continue
-      const batch = getRecipe(r.cooksBatch)!
+      const batchId = r.cooksBatch ?? r.fromBatch
+      if (!batchId) continue
+      const batch = getRecipe(batchId)!
       expect(batch.meal, r.id).toBe('batch')
       const inBatch = new Set(batch.ingredients.map(i => i.ingredient))
       for (const i of r.ingredients) {

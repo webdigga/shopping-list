@@ -106,6 +106,7 @@ Nothing on the list is editable in the app: every addition goes through Claude s
 - Name, meal type, cook time, macros.
 - If `batchCookedOn` is set: note "Batch-cooked on <day>".
 - If `cooksBatch` is set (the meal eaten on the day its batch is cooked): a "Double batch today" banner, then the batch recipe's ingredients and method, then any other ingredients for this meal and a "To serve" method. The meal's own ingredients marked `batch-cooked` are its share of the batch, for macros and shopping.
+- If `fromBatch` is set (a portion of a batch cooked another day): the ingredient list starts with "1 portion" of that batch, linked, in place of its `batch-cooked` ingredients, so a share like ⅔ of a tin never shows.
 - If `prepAhead` is set: show it at the top.
 - Ingredients with exact quantities and notes.
 - Method as numbered steps.
