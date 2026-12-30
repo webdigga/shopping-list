@@ -8910,6 +8910,11 @@
       "name": "Body wash"
     },
     {
+      "id": "brazil-nuts",
+      "name": "Brazil nuts",
+      "after": "mixednuts"
+    },
+    {
       "id": "clothes-washing-liquid",
       "name": "Clothes washing liquid"
     },

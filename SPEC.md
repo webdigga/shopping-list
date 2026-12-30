@@ -88,7 +88,7 @@ Shows as soon as the app opens.
 ### 4.3 Shopping
 Defaults to the **next** week from Thursday evening until the Friday shop is done, otherwise the current week. Week picker at the top.
 
-Sections are aisles, in `aisleOrder`: Fruit & veg, Bakery, Dairy, Meat & fish, Frozen, Cupboard, Eggs & oil, then Household & extras (`extras`, a fixed list) and Sainsbury's. Within an aisle, sort by `aisleRank`, then name.
+Sections are aisles, in `aisleOrder`: Fruit & veg, Bakery, Dairy, Meat & fish, Frozen, Cupboard, Eggs & oil, then Household & extras (`extras`, a fixed list) and Sainsbury's. Within an aisle, sort by `aisleRank`, then name. An extra with `after` (Brazil nuts) sits straight after that ingredient in its aisle instead, and is not counted in calories.
 
 Every item is tickable (tick = bought) and shows:
 - Its `buy` text exactly as given (cupboard and freezer staples without `buy` show the week's amount)
@@ -173,7 +173,7 @@ weeks       [{ week: 1|2|3,
                       meals[{time, slot, recipe|null, free}], prep[], totals{...}, note? }],
                shopping[{ ingredient, name, category, totalQty, unit, packSize, packUnit, stockTracked,
                           buy?, usedOnDays[], lastNeededOn, openedPack?{openedOn} }] }]
-extras      [{ id, name }]
+extras      [{ id, name, after? }]
 ```
 
 Macros, day totals and shopping quantities are pre-computed from the per-100g values. Don't recalculate them in the app.

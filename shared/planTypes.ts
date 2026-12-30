@@ -111,6 +111,8 @@ export interface Week {
 export interface ExtraItem {
   id: string
   name: string
+  /** Ingredient id to sit straight after, in its aisle, instead of under Household & extras. */
+  after?: string
 }
 
 export interface PlanData {

@@ -31,6 +31,13 @@ describe('extras', () => {
     const names = plan.extras.map(e => e.name)
     expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b, 'en-GB', { sensitivity: 'base' })))
   })
+
+  it('shelved after an ingredient always show, because that ingredient is on every week’s list', () => {
+    for (const e of plan.extras) {
+      if (!e.after) continue
+      for (const w of plan.weeks) expect(w.shopping.map(s => s.ingredient), `${e.id} W${w.week}`).toContain(e.after)
+    }
+  })
 })
 
 describe('shopping tick keys', () => {

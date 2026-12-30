@@ -7,7 +7,7 @@ import { getIngredient, getWeek } from '@/plan/data'
 import { formatAmount, formatLongDate, formatShortDate, itemNoun } from '@/plan/format'
 import { cycleInstances, defaultShoppingInstance } from '@/plan/schedule'
 import { lastsUntil, openedOn, shoppingAisles, stapleBuy } from '@/plan/shopping'
-import { Extras } from '@/components/Extras/Extras'
+import { Extras, ExtrasAfter } from '@/components/Extras/Extras'
 import ui from '@/styles/ui.module.css'
 import styles from './Shopping.module.css'
 
@@ -50,7 +50,7 @@ export function Shopping() {
     const amount = item.buy ?? `${weekNeed(item)} this week`
     const buy = item.stockTracked ? stapleBuy(item, stock[item.ingredient] ?? 0) : null
     return (
-      <li key={item.ingredient} className={item.stockTracked ? styles.staple : undefined}>
+      <li className={item.stockTracked ? styles.staple : undefined}>
         <label className={`${ui.check} ${ticked ? ui.checkDone : ''}`} data-testid={`shop-${item.ingredient}`}>
           <input type="checkbox" checked={ticked} onChange={e => setTick(item.ingredient, e.target.checked)} />
           <span className={ui.checkBody}>
@@ -105,7 +105,14 @@ export function Shopping() {
           <section className={ui.section} aria-label={aisle}>
             <h2 className={ui.sectionTitle}>{aisle}</h2>
             {aisle === 'Cupboard' && <p className={ui.muted}>You may already have some of these at home.</p>}
-            <ul className={ui.list}>{items.map(row)}</ul>
+            <ul className={ui.list}>
+              {items.map(item => (
+                <Fragment key={item.ingredient}>
+                  {row(item)}
+                  <ExtrasAfter ingredient={item.ingredient} ticks={ticks} onTick={setTick} />
+                </Fragment>
+              ))}
+            </ul>
           </section>
           {index === extrasAfter && extras}
         </Fragment>
